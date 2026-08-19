@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "types": ["node", "@playwright/test"],
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowSyntheticDefaultImports": true,
+
+    "paths": {
+      "@core/fixtures/*": ["./core/fixtures/*"],
+      "@core/utils/*": ["./core/utils/*"],
+      "@page-objects/*": ["./page-objects/*"],
+      "@api/*": ["./core/api/*"],
+      "@core/constants/*": ["./core/constants/*"]
+    }
+  }
+}
