@@ -32,8 +32,10 @@ export type ProductResponse = {
 
 export type OrderItemPayload = {
     productId: string;
-    quantity: number;
+    name: string;
     price: number;
+    emoji: string;
+    quantity: number;
 };
 
 export type PlaceOrderPayload = {
@@ -42,6 +44,7 @@ export type PlaceOrderPayload = {
     recipientPhone: string;
     address: string;
     paymentMethod: 'cash' | 'card';
+    paymentIntentId?: string | null;
     totalPrice: number;
 };
 

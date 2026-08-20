@@ -8,7 +8,7 @@ export class CartPage extends BasePage {
 
     private readonly cartTitle = this.page.getByRole('heading', { name: /Giỏ hàng của bạn/i });
 
-    async verifyOnCartPage() {
+    async verifyCartPageIsVisible() {
         await expect(this.page).toHaveURL(/\/cart$/);
         await expect(this.cartTitle).toBeVisible();
     }

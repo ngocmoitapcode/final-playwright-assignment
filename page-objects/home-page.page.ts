@@ -21,7 +21,7 @@ export class HomePage extends BasePage {
         await this.cartButton.click();
     }
 
-    async getCartBadgeCount(): Promise<number> {
+    async getCartBadgeQuantity(): Promise<number> {
         const badgeText = await this.cartButton.locator('xpath=.//*[contains(text(), "1") or contains(text(), "2") or contains(text(), "3") or contains(text(), "4") or contains(text(), "5") or contains(text(), "6") or contains(text(), "7") or contains(text(), "8") or contains(text(), "9")]').first().textContent();
         return badgeText ? parseInt(badgeText.trim(), 10) : 0;
     }
